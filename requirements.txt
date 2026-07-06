@@ -1,0 +1,9 @@
+torch>=2.0
+gymnasium>=0.29
+minigrid>=2.3
+numpy
+matplotlib
+imageio
+pillow
+# опционально, для реальной VLM (ClipVLMScorer) -- не нужно для ProxyVLMScorer:
+transformers>=4.30
